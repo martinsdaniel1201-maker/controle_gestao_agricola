@@ -146,6 +146,7 @@ function showTab(e, id, opts) {
     'conf_menu':   { nome: 'CENTRAL AGRÍCOLA', icon: 'fa-gauge-high' },
     'central_os_aging': { nome: 'O.S. EM ABERTO', icon: 'fa-hourglass-half' },
     'central_apontamentos': { nome: 'APONTAMENTO DE HORAS', icon: 'fa-users-gear' },
+    'central_bi': { nome: 'PAINEL BI', icon: 'fa-chart-line' },
     'viagens_caminhoes': { nome: 'VIAGENS DE CAMINHÕES', icon: 'fa-truck-moving' },
     'conf_novo_recurso': { nome: 'CENTRAL AGRÍCOLA', icon: 'fa-tools' },
     'tratos_menu': { nome: 'TRATOS CULTURAIS', icon: 'fa-spray-can' },
@@ -174,6 +175,9 @@ function showTab(e, id, opts) {
   }
   if (id === 'central_apontamentos' && typeof capoInit === 'function' && !restaurando) {
     capoInit();
+  }
+  if (id === 'central_bi' && typeof biInit === 'function' && !restaurando) {
+    biInit();
   }
   if (id === 'viagens_caminhoes' && typeof vcInit === 'function' && !restaurando) {
     vcInit();
@@ -210,6 +214,7 @@ const BN_MAPA = {
   'conf_menu':            'bn-central',
   'central_os_aging':     'bn-central',
   'central_apontamentos': 'bn-central',
+  'central_bi':           'bn-central',
   'conf_novo_recurso':    'bn-central',
   'plantio_aba':          'bn-plantio',
   'mapas_aba':            'bn-mapas'
